@@ -2,7 +2,7 @@
 
 **Network:** Base  
 **Contract:** `0x50626097a780881d3dFf1Ff97579e6dAF965366B`  
-**Version:** 1.0  
+**Version:** 3.0  
 **Date:** 19 July 2026
 
 > This repository contains a project-authored technical security review. It is not an independent third-party audit, certification, guarantee, or endorsement.
@@ -70,8 +70,8 @@ Could you please help us with two points?
 1. Identify, at least at a technical-category level, the signal that caused the current warning, so we can address it directly.
 2. Confirm whether Blockaid would accept a narrowly scoped independent review from a smaller reputable smart-contract security provider, provided the report includes source/bytecode matching, transfer and sell testing, permission analysis, and a signed conclusion.
 
-Security repository: [INSERT GITHUB URL]
-Report PDF: [INSERT PDF URL]
+Security repository: https://github.com/jedi566666/mtp-security
+Report PDF: https://github.com/jedi566666/mtp-security/blob/main/reports/MTP_Security_Analysis_Report_v3.0.pdf
 Contract: 0x50626097a780881d3dFf1Ff97579e6dAF965366B on Base
 
 We remain fully cooperative and are willing to provide deployment transactions, controlled transfer/swap evidence, compiler settings, and any other specific material your analysts require. We respectfully ask that the case remain open while we pursue a proportionate independent review.

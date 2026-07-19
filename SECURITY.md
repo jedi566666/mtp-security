@@ -2,7 +2,7 @@
 
 **Network:** Base  
 **Contract:** `0x50626097a780881d3dFf1Ff97579e6dAF965366B`  
-**Version:** 1.0  
+**Version:** 3.0  
 **Date:** 19 July 2026
 
 > This repository contains a project-authored technical security review. It is not an independent third-party audit, certification, guarantee, or endorsement.

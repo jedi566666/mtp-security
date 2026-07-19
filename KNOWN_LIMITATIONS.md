@@ -2,7 +2,7 @@
 
 **Network:** Base  
 **Contract:** `0x50626097a780881d3dFf1Ff97579e6dAF965366B`  
-**Version:** 1.0  
+**Version:** 3.0  
 **Date:** 19 July 2026
 
 > This repository contains a project-authored technical security review. It is not an independent third-party audit, certification, guarantee, or endorsement.
@@ -11,7 +11,7 @@
 
 - This is not an independent audit.
 - The review relies on the supplied verified source and screenshots.
-- No formal verification, fuzzing or full test suite was executed for version 1.0.
+- No formal verification, fuzzing or full test suite was executed for version 3.0.
 - The deployment transaction hash was not independently captured for this release.
 - DEX pool bytecode, reserves, LP custody and routers were not audited.
 - Founder wallet custody and operational security were not assessed.
